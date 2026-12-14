@@ -6,12 +6,13 @@ This directory contains my learning notes, practical exercises, and hands-on exp
 
 1. What is DevOps?
 2. Why Linus matters?
-3. Basic Command Line Operations
-4. Files and Directories
-5. File Permissions
-6. Users and Groups
-7. Processes
-8. Package management
-9. System operations
-10. Command-line mastery
-11. Module 1 Project
+3. Linus Shell
+4. Basic Command Line Operations
+5. Files and Directories
+6. File Permissions
+7. Users and Groups
+8. Processes
+9. Package management
+10. System operations
+11. Command-line mastery
+12. Module 1 Project
