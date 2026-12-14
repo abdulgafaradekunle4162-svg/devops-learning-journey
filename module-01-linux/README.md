@@ -1,0 +1,11 @@
+## Introduction to DevOps and Linux Fundamentals 
+
+This directory contains my learning notes, practical exercises, and hands-on experience with Linux as part of my DevOps Engineering journey.
+
+## Topics Covered
+
+1. What is DevOps?
+2. Basic Command Line Operations
+3. Files and Directories
+3. File Permissions
+4. Users and Groups
