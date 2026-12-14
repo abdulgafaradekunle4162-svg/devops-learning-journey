@@ -1,4 +1,4 @@
-## Introduction to DevOps and Linux Fundamentals 
+# Introduction to DevOps and Linux Fundamentals 
 
 This directory contains my learning notes, practical exercises, and hands-on experience with Linux as part of my DevOps Engineering journey.
 
