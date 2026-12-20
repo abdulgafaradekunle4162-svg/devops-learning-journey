@@ -13,6 +13,7 @@ The command line is a text-based interface that allows users to interact with a 
 | `cp`    | Copies files and directories.                         |
 | `mv`    | Moves or renames files and directories.               |
 | `rm`    | Removes files and directories.                        |
+| `echo`  | it simply display text                                |
 | `cat`   | Displays the contents of a file.                      |
 | `clear` | Clears the terminal screen.                           |
 
@@ -24,7 +25,20 @@ only last for 60 minutes per session, it gave 3 sessions per day, you can upgrad
 
 The lab (labex) link
 
-[Your First Linux Lab](https://labex.io/labs/linux-your-first-linux-lab-270253)
+[Your First Linux Lab]([https://labex.io/labs/linux-your-first-linux-lab-270253]
 
+### The Mistake I Made and How I Corrected It
 
+If you look at the screenshot, you'll notice that I was trying to remove a directory named `Gaffy`.
+
+Initially, I tried using just `rm`, but I discovered that `rm` without additional options cannot remove a directory.
+
+Here's what I learned:
+
+- `rmdir` is used to remove empty directories.
+- `rm -r` is used to remove directories containing files or other directories.
+- Be careful with rm -r, because it can delete files and directories permanently.
+
+This helped me understand the difference between deleting files and removing directories in Linux.
+Now, i can confidently use those commands, mistake can still happen, even the best of DevOps engineers still do.
 
