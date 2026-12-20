@@ -1,4 +1,4 @@
-**#The simplest way to define the **Linux Shell** is:**
+**# The simplest way to define the **Linux Shell** is:**
 
 **A Linux Shell is a program that allows you to communicate with the Linux operating system by typing commands.**
 
