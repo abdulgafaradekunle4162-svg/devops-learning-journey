@@ -40,5 +40,6 @@ Here's what I learned:
 - Be careful with rm -r, because it can delete files and directories permanently.
 
 This helped me understand the difference between deleting files and removing directories in Linux.
-Now, i can confidently use those commands, mistake can still happen, even the best of DevOps engineers still do.
+Now, i can confidently use those commands, mistake can still happen, even the best of DevOps engineers still do, but learning to correct it is very
+important.
 
