@@ -9,6 +9,8 @@ Imagine you have a file on your laptop containing important information, you may
 Linus has a permission system that controls who can read, modify or execute files and who can access directories.
 Linus permissions are built around three types of users.
 
-| category
-| User
-|
+| category|   | Meaning |
+| U-User       The file's owner
+| G-group         Users belonging to the file's group
+| O-others        Everyone else
+| a-all           owner, groups and others
