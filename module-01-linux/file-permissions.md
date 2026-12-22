@@ -18,7 +18,7 @@ Linux permissions are built around three types of users.
 | **O – Others** | Everyone else.                       |
 | **A – All**    | The owner, group, and others.        |
 
-**Small note:** Remember that `a` represents all three categories, rather than being a separate user category.
+`a` represents all three categories, rather than being a separate user category.
 
 ### **Linux File Permission Types**
 
