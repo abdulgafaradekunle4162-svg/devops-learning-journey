@@ -66,5 +66,9 @@ The first dash '-' indicates the file types and the remaining 9 characters repre
 
 for example, if you run: ls -l on a directory you might see drwxrwxr-x. the d at the beginning tell it's a directory.
 
+### Changing of permission with Chmod
+What is Chmod? means change mode. it's Linux command used to change files and directories permission. screenshot below for practical demonstration:
+
+<img width="1366" height="768" alt="Screenshot (30)" src="https://github.com/user-attachments/assets/11d42d61-17a3-4316-a508-6efad3bf60a2" />
 
 
