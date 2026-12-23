@@ -42,3 +42,6 @@ you can see it returned the exact permission.txt, then i used ls -l(small letter
 
 ### understanding permission representation
 in the screenshot, there is something that looks like this: -rw-rw-r-- 1 labex labex 0 Nov 29 11:12 permission.txt
+we focus on this -rw-rw-r-- and leave every other detailed for now.
+
+the first dash '-' indicates the file types and the remaining 9 characters represent permission
