@@ -91,3 +91,11 @@ The interesting part is that we can add these numbers together
 3. 5 = 4+1 = r-x
 4. 4 = Read only (r--)
 
+How does this work with chmod? for example: chmod 640 permission.txt
+1. The first 6: user or owner get read and write but no execute permission
+2. The second 4: The group get only read, but no write or execute permission
+3. The third 0: others get no permission
+4. permission.txt: the file we are modifying. screenshot below for practical demonstration:
+
+<img width="1366" height="768" alt="Screenshot (34)" src="https://github.com/user-attachments/assets/a6c08510-0446-4f5f-b7a4-6ff10e423c19" />
+
