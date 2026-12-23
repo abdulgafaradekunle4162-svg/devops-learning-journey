@@ -71,4 +71,23 @@ What is Chmod? means change mode. it's Linux command used to change files and di
 
 <img width="1366" height="768" alt="Screenshot (30)" src="https://github.com/user-attachments/assets/11d42d61-17a3-4316-a508-6efad3bf60a2" />
 
+### Important operators used throughout the permission modification with Chmod
+| Symbol    | Meaning                |
+| ----------| -----------------------|
+| +         | Add a permission       |
+| -         | Remove a permission    |
+| =         | Set permission exactly |
+
+### Numeric Permissions
+Linus also allows us to use numbers instead of letters with chmod. for example:
+1. 4 = Read
+2. 2 = Write
+3. 1= execute
+4. 0= No Permission
+
+The interesting part is that we can add these numbers together
+1. 7 = 4+2+1 = rwx
+2. 6 = 4+2 = rw-
+3. 5 = 4+1 = r-x
+4. 4 = Read only (r--)
 
