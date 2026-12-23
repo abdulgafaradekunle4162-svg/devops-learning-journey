@@ -6,7 +6,7 @@ Imagine you have a file on your laptop containing important information, you may
 3. other users read it, but not edit it
 4. Certain users not access it all.
 
-## **Linux File Permissions**
+## Linux File Permissions
 Linux has a permission system that controls who can read, modify or execute files and who can access directories.
 
 Linux permissions are built around three types of users.
@@ -20,7 +20,7 @@ Linux permissions are built around three types of users.
 
 `a` represents all three categories, rather than being a separate user category.
 
-### **Linux File Permission Types**
+### Linux File Permission Types
 
 | Permission        | Symbol | Meaning                                                         |
 | ----------------- | ------ | --------------------------------------------------------------- |
@@ -31,12 +31,14 @@ Linux permissions are built around three types of users.
 
 Linux uses these three basic permissions (`r`, `w`, and `x`) to control what users can do with files and directories.
 
-### **Now onto the practical: understanding permission representation**
-I used the same platform for practice, which is Labex
+### Now onto the practical:
+I used the same platform for practice, which is Labex.
 created a file called permission.txt and i view permissions using ls -l, screenshot below
 
 <img width="1366" height="768" alt="Screenshot (28)" src="https://github.com/user-attachments/assets/c66e9e35-d6b1-4388-88bc-cc603b92793a" />
-before i go on, there was a mistake i made, in the screenshot i firstly used Ls -1(one): which means display files in a detail format.
+
+Before i go on, there was a mistake i made, in the screenshot i firstly used Ls -1(one): which means display files in a detail format.
 you can see it returned the exact permission.txt, then i used ls -l(small letter of L): which means view file permission.
 
-
+### understanding permission representation
+in the screenshot, there is something that looks like this: -rw-rw-r-- 1 labex labex 0 Nov 29 11:12 permission.txt
