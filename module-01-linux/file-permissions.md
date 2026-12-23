@@ -99,3 +99,9 @@ How does this work with chmod? for example: chmod 640 permission.txt
 
 <img width="1366" height="768" alt="Screenshot (34)" src="https://github.com/user-attachments/assets/a6c08510-0446-4f5f-b7a4-6ff10e423c19" />
 
+one important thing to remember: Numeric chmod permissions use three digits in this format
+X = Owner
+Y = Group
+Z = Others
+
+### Chmod and directories
