@@ -31,4 +31,12 @@ Linux permissions are built around three types of users.
 
 Linux uses these three basic permissions (`r`, `w`, and `x`) to control what users can do with files and directories.
 
+### **Now onto the practical: understanding permission representation**
+I used the same platform for practice, which is Labex
+created a file called permission.txt and i view permissions using ls -l, screenshot below
+
+<img width="1366" height="768" alt="Screenshot (28)" src="https://github.com/user-attachments/assets/c66e9e35-d6b1-4388-88bc-cc603b92793a" />
+before i go on, there was a mistake i made, in the screenshot i firstly used Ls -1(one): which means display files in a detail format.
+you can see it returned the exact permission.txt, then i used ls -l(small letter of L): which means view file permission.
+
 
