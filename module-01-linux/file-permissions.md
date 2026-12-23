@@ -57,4 +57,14 @@ The first dash '-' indicates the file types and the remaining 9 characters repre
 | rw-      | Group can read, write but cannot execute   |
 | r--      | Others can read but cannot write or execute|
 
+### understanding the first character `-` : this tells us it's a regular file, i may also encounter 
+| Symbol    | Meaning                |
+| ----------| -----------------------|
+| `-`       | Regular file           |
+| d         | directory (folder).    |
+| L         | Symbolic link          |
+
+for example, if you run: ls -l on a directory you might see drwxrwxr-x. the d at the beginning tell it's a directory.
+
+
 
