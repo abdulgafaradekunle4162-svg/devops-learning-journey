@@ -63,6 +63,5 @@ The screenshot below demonstrate how i create and manage a user account called j
 <img width="1366" height="768" alt="Screenshot (44)" src="https://github.com/user-attachments/assets/db648c0c-6c26-4fd9-b48a-15ba66fa0d8d" />
 <img width="1366" height="768" alt="Screenshot (47)" src="https://github.com/user-attachments/assets/6e6b9c2b-a13a-49a4-8068-40b799ded050" />
  The mistake i made in the fourth screenshot image is this:
- when we try to check whether john home directory actually exist, using command line: **Ls -ld/home/john**. the output said no home directory, so we had to create the home directory separately using **sudo mkdir -p /home/john**. and when we **Ls -ld/home/john** it displayed the home directory
- for us. 
+ when we try to check whether john home directory actually exist, using command line: **Ls -ld/home/john**. the output said no home directory, so we had to create the home directory separately using **sudo mkdir -p /home/john**. and when we **Ls -ld/home/john** it displayed the home directory for us. 
 
