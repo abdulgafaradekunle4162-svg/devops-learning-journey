@@ -27,4 +27,31 @@ for example: Chown john:developers permission.txt. This means owner becomes john
 ### practical using labex
 An important practical point here, since we logged in as Labex we cannot normally chnaged the file's ownership to another using ordinary chown
 the operation generally require administrative privileges.
-our account belongs to the sudo group, so we used sudo
+our account belongs to the sudo group, so we try used sudo.
+
+1. i use Whoami- to know where we are, the username.
+2. i use groups- to know the groups it belongs to
+3. i use getent group- to get the groups known to the system
+screenshot images below that demonstrate it:
+
+<img width="1366" height="768" alt="Screenshot (38)" src="https://github.com/user-attachments/assets/6c1a23c0-1c15-42d2-9ca3-3a1d9c01cbc6" />
+<img width="1366" height="768" alt="Screenshot (39)" src="https://github.com/user-attachments/assets/dc2a3085-4a44-45fe-a503-160d94b469f1" />
+<img width="1366" height="768" alt="Screenshot (40)" src="https://github.com/user-attachments/assets/85a5048f-0c1e-47bc-a7f3-a94e1e24697f" />
+
+### understanding the outputs
+screenshot 2 and 3 shows the groups known to the system. every line follows this structure:
+groupname:xgroupID:memebers
+for example: Public:x:5002:labex, this means
+1. public= Groupname
+2. x= place holder for protected group password information.
+3. 5002= Group ID (GID)
+4. Labex: user who belongs to the group
+Another Example:
+ssl-certicicate:x:121:labex. This tells us that Labex belongs to the ssl-cert group.
+
+Screenshot 3 show how i changed the group to public, both the user or owner and the group was labex but after i ran the syntax and listed it 
+out with ls -l the groupname came out as Public.
+
+
+
+
