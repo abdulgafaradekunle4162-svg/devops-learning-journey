@@ -57,4 +57,12 @@ creating and managing Linux users and groups.
 Linux provides a command called useradd from creating new user accounts.
 Basic Syntax: **Sudo useradd username**
 
+The screenshot below demonstrate how i create and manage a user account called john- A class practical
+<img width="1366" height="768" alt="Screenshot (41)" src="https://github.com/user-attachments/assets/0784e7ca-6af2-4196-88db-e891c21ed35d" />
+<img width="1366" height="768" alt="Screenshot (42)" src="https://github.com/user-attachments/assets/7d094190-4c68-4588-bf41-99614cc49bc1" />
+<img width="1366" height="768" alt="Screenshot (44)" src="https://github.com/user-attachments/assets/db648c0c-6c26-4fd9-b48a-15ba66fa0d8d" />
+<img width="1366" height="768" alt="Screenshot (47)" src="https://github.com/user-attachments/assets/6e6b9c2b-a13a-49a4-8068-40b799ded050" />
+ The mistake i made in the fourth screenshot image is this:
+ when we try to check whether john home directory actually exist, using command line: **Ls -ld/home/john**. the output said no home directory, so we had to create the home directory separately using **sudo mkdir -p /home/john**. and when we **Ls -ld/home/john** it displayed the home directory
+ for us. 
 
