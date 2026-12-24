@@ -11,17 +11,17 @@ The second Labex: The group associated with the file.
 
 
 ## Introducing Chown 
-Chown: means change owner. the structure is: Chown new_owner filename. for example: Chown john permission.txt. this attempt make john the owner of
+Chown: means change owner. the structure is: **Chown new_owner filename**. for example: Chown john permission.txt. this attempt make john the owner of
 permission.txt.
 usually changing ownership require administrative privileges (Sudo) sudo: means Superdo.
 
 ### Changing group
 we can also change the group associated  with the file using Chown still.
-The syntax or structure is: Chown :groupname filename. for example: Chown :developers permission.txt. this changes file group to developers while 
+The syntax or structure is: **Chown :groupname filename**. for example: Chown :developers permission.txt. this changes file group to developers while 
 keeping its current owner.
 
 ### Changing both owner and the group together
-you can change both once by using: Chown new_owner name:groupname filename
+you can change both once by using: **Chown new_owner name:groupname filename**
 for example: Chown john:developers permission.txt. This means owner becomes john and group become developers.
 
 ### practical using labex
@@ -52,6 +52,9 @@ ssl-certicicate:x:121:labex. This tells us that Labex belongs to the ssl-cert gr
 Screenshot 3 show how i changed the group to public, both the user or owner and the group was labex but after i ran the syntax and listed it 
 out with ls -l the groupname came out as Public.
 
-
+### Creating of Linux users
+creating and managing Linux users and groups.
+Linux provides a command called useradd from creating new user accounts.
+Basic Syntax: **Sudo useradd username**
 
 
