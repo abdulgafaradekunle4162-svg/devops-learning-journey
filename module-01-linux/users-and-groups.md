@@ -1,4 +1,17 @@
 # What are users and groups in Linux?
 users are simply the file's owner while groups are user's belonging to the file's group.
 
-we have learned how to change what users are allowed to do with files and directories. Now we will learn how to change who own the file or directory
+We remember that with chmod, we control what someone that can do with a file.
+with chown, we control who own the file. for example when we create and run
+1. touch permission.txt
+2. Ls -l permission.txt.
+we see something like this:
+
+
+
+
+
+
+## Introducing Chown 
+Chown, means change owner. for example:
+Chown john permission.txt. this change the owner of permission.txt to john, assuming that users exists and have sufficient privileges.
