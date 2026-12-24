@@ -111,4 +111,9 @@ Permissions works slightly different on directories (folders)
 3. x: Allows you to enter or access the directory and access items inside it, subject to their permissions.
 This is important in Linus Admininistration and DevOps.
 
- 
+ ### Practical demonstration that shows how chmod works with directories
+ screenshot below:
+
+ <img width="1366" height="768" alt="Screenshot (37)" src="https://github.com/user-attachments/assets/66089949-c81d-434b-92fb-a09099fe372a" />
+
+Linux file permissions provide a way to control access to files and directories by determining who can read, write, or execute them. These permissions work alongside Linux users and groups, which will be covered in the next section.
