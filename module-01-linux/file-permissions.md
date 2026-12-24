@@ -105,3 +105,10 @@ Y = Group
 Z = Others
 
 ### Chmod and directories
+Permissions works slightly different on directories (folders)
+1. r: Allows you to list the directory's contents.
+2. w: Allows you to create, delete or rename entries inside the directory (usually alongside execute permission).
+3. x: Allows you to enter or access the directory and access items inside it, subject to their permissions.
+This is important in Linus Admininistration and DevOps.
+
+ 
