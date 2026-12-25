@@ -158,9 +158,12 @@ Since that directory didn't exist, it returned the error.
 | `sudo chown john:john /home/user`  | Assign ownership                  |
 | `sudo passwd username`             | Set user's password               |
 | `sudo groupadd groupname`          | Create a group                    |
-| `sudo usermod -aG developers user` | Add user to a supplementary group |
+| `sudo usermod -aG groupname usern` | Add user to a supplementary group |
 | `groups username`                  | Check user group memberships      |
+| `sudo userdel username`            | Delete user account only          |
+| `sudo userdel -r username``        | Delete user account & homediretory| 
+| `sudo groupdel groupname`          | Delete user group                 | 
 
 
-
-
+### Conclusion
+Understanding Linux users and groups helps us manage user accounts, group memberships, and file ownership, making it easier to control access and permissions within a Linux system.
