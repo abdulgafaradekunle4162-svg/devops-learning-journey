@@ -24,7 +24,7 @@ keeping its current owner.
 you can change both once by using: **Chown new_owner name:groupname filename**
 for example: Chown john:developers permission.txt. This means owner becomes john and group become developers.
 
-### practical using labex
+### Class practical using labex
 An important practical point here, since we logged in as Labex we cannot normally chnaged the file's ownership to another using ordinary chown
 the operation generally require administrative privileges.
 our account belongs to the sudo group, so we try used sudo.
@@ -57,8 +57,8 @@ creating and managing Linux users and groups.
 Linux provides a command called useradd from creating new user accounts.
 Basic Syntax: **Sudo useradd username**
 
-**The screenshot below demonstrate how i create and manage a user account called john- A class practical**:
-These are what we carried out: 
+**The screenshot below demonstrate how i create and manage a user account called john: A class practical**:
+These are what we achieved: 
 1. Check if the user name john already exist
 2. Add or create the user
 3. ID: User ID (UID) and Group ID (GID)
@@ -73,15 +73,15 @@ These are what we carried out:
 <img width="1366" height="768" alt="Screenshot (47)" src="https://github.com/user-attachments/assets/6e6b9c2b-a13a-49a4-8068-40b799ded050" />
 
 **The mistake i made in the fourth screenshot image is this**:
-when we try to check whether john home directory actually exist, using command line: **Ls -ld/home/john**. the output said no home directory, so we had to create the home directory separately using **sudo mkdir -p /home/john**. and when we **Ls -ld/home/john** it displayed the home directory for us. we can also create a user account automatically with their home directly by adding (-m) to the command: **sudo useradd -m john**
+when i try to check whether john home directory actually exist, using command line: **Ls -ld/home/john**. the output said no home directory, so we had to create the home directory separately using **sudo mkdir -p /home/john**. and when we **Ls -ld/home/john** it displayed the home directory for us. we can also create a user account automatically with their home directly by adding (-m) to the command: **sudo useradd -m john**
 
 ### Managing Linux users
-These are what we carried out:
+These are what we achieved:
 1. Set a password for user john
 2. Id again
 3. create group called **developers**
 4. verify it
-5. Add john the group **developers**
+5. Add john to the **developers** group
 6. Delete user john account and his home directory.
 7. Delete the group he belongs to
 
@@ -90,3 +90,19 @@ These are what we carried out:
 <img width="1366" height="768" alt="Screenshot (49)" src="https://github.com/user-attachments/assets/00c7db18-5185-416b-9251-a91c44767838" />
 <img width="1366" height="768" alt="Screenshot (50)" src="https://github.com/user-attachments/assets/a3fbac8c-cee0-4006-899a-e2f452f1d626" />
 <img width="1366" height="768" alt="Screenshot (51)" src="https://github.com/user-attachments/assets/c4827bed-92e7-4e1c-aa45-e62ac52f0f65" />
+
+## This is Another practical exercise
+These are what i achieved:
+1. Create developer1 with a home directory
+2. Check UID, GID and groups
+3. Display account information
+4. Set the user's password
+5. Create backend and frontend groups
+6. Add developer1 to both groups
+7. Verify group membership
+8. Create project-work/app.txt
+9. Change its owner and group
+10. Verify ownership
+11. Delete developer1 and home directory
+12. Delete backend and frontend groups
+
