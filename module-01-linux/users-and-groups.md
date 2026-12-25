@@ -152,3 +152,21 @@ Since that directory didn't exist, it returned the error.
 
 
 
+### **Commands used throughout the exercises**
+
+| Command    | Purpose                                                             |
+| ---------- | ------------------------------------------------------------------- |
+| `whoami`   | Displays the current logged-in username.                            |
+| `id`       | Displays a user's UID, GID, and group memberships.                  |
+| `who`      | Shows users currently logged into the system.                       |
+| `useradd`  | Creates a new user account.                                         |
+| `usermod`  | Modifies an existing user account.                                  |
+| `userdel`  | Deletes a user account.                                             |
+| `groupadd` | Creates a new group.                                                |
+| `groupdel` | Deletes a group.                                                    |
+| `groups`   | Displays the groups a user belongs to.                              |
+| `passwd`   | Changes a user's password.                                          |
+| `su`       | Switches to another user account.                                   |
+| `sudo`     | Executes commands with elevated privileges, subject to permissions. |
+
+
