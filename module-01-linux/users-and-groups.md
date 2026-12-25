@@ -148,18 +148,18 @@ Since that directory didn't exist, it returned the error.
 
 ### **Commands used throughout the exercises**
 
-| Command                            | What you learned                  |
+| Command                            | What i learned                    |
 | ---------------------------------- | --------------------------------- |
-| `sudo useradd john`                | Create a user                     |
+| `sudo useradd `                    | Create a user                     |
 | `id john`                          | Check user's UID and GID          |
-| `getent passwd john`               | View user account information     |
-| `sudo mkdir -p /home/john`         | Create a home directory           |
-| `sudo useradd -m john`             | Create both user home directory   |
-| `sudo chown john:john /home/john`  | Assign ownership                  |
-| `sudo passwd john`                 | Set user's password               |
-| `sudo groupadd developers`         | Create a developer group          |
-| `sudo usermod -aG developers john` | Add John to a supplementary group |
-| `groups john`                      | Check John's group memberships    |
+| `getent passwd username`           | View user account information     |
+| `sudo mkdir -p /home/username`     | Create a home directory           |
+| `sudo useradd -m username`         | Create both user home directory   |
+| `sudo chown john:john /home/user`  | Assign ownership                  |
+| `sudo passwd username`             | Set user's password               |
+| `sudo groupadd groupname`          | Create a group                    |
+| `sudo usermod -aG developers user` | Add user to a supplementary group |
+| `groups username`                  | Check user group memberships      |
 
 
 
