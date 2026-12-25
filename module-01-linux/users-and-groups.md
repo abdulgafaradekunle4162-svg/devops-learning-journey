@@ -154,8 +154,9 @@ Since that directory didn't exist, it returned the error.
 | `id john`                          | Check user's UID and GID          |
 | `getent passwd username`           | View user account information     |
 | `sudo mkdir -p /home/username`     | Create a home directory           |
-| `sudo useradd -m username`         | Create both user home directory   |
-| `sudo chown john:john /home/user`  | Assign ownership                  |
+| `sudo useradd -m username`         | Create both user & home directory |
+| `ls -ld /home/username             | Check home directory exist        |
+| `sudo chown john:john /home/usern` | Assign ownership                  |
 | `sudo passwd username`             | Set user's password               |
 | `sudo groupadd groupname`          | Create a group                    |
 | `sudo usermod -aG groupname usern` | Add user to a supplementary group |
