@@ -57,11 +57,36 @@ creating and managing Linux users and groups.
 Linux provides a command called useradd from creating new user accounts.
 Basic Syntax: **Sudo useradd username**
 
-The screenshot below demonstrate how i create and manage a user account called john- A class practical
+**The screenshot below demonstrate how i create and manage a user account called john- A class practical**:
+These are what we carried out: 
+1. if the user name john already exist
+2. Add or create the user
+3. ID: User ID (UID) and Group ID (GID)
+4. check the group user belongs to
+5. check whether his home directory actually exist
+6. give user john ownership of his home directory
+7. verify his home directory
+
 <img width="1366" height="768" alt="Screenshot (41)" src="https://github.com/user-attachments/assets/0784e7ca-6af2-4196-88db-e891c21ed35d" />
 <img width="1366" height="768" alt="Screenshot (42)" src="https://github.com/user-attachments/assets/7d094190-4c68-4588-bf41-99614cc49bc1" />
 <img width="1366" height="768" alt="Screenshot (44)" src="https://github.com/user-attachments/assets/db648c0c-6c26-4fd9-b48a-15ba66fa0d8d" />
 <img width="1366" height="768" alt="Screenshot (47)" src="https://github.com/user-attachments/assets/6e6b9c2b-a13a-49a4-8068-40b799ded050" />
- The mistake i made in the fourth screenshot image is this:
- when we try to check whether john home directory actually exist, using command line: **Ls -ld/home/john**. the output said no home directory, so we had to create the home directory separately using **sudo mkdir -p /home/john**. and when we **Ls -ld/home/john** it displayed the home directory for us. 
 
+**The mistake i made in the fourth screenshot image is this**:
+when we try to check whether john home directory actually exist, using command line: **Ls -ld/home/john**. the output said no home directory, so we had to create the home directory separately using **sudo mkdir -p /home/john**. and when we **Ls -ld/home/john** it displayed the home directory for us. we can also create a user account automatically with their home directly by adding (-m) to the command: **sudo useradd -m john**
+
+### Managing Linux users
+These are what we carried out:
+1. Set a password for user john
+2. Id again
+3. create group called **developers**
+4. verify it
+5. Add john the group **developers**
+6. Delete user john account and his home directory.
+7. Delete the group he belongs to
+
+ **screenshot below for demonstration**:
+<img width="1366" height="768" alt="Screenshot (48)" src="https://github.com/user-attachments/assets/80dc5971-9c37-44bb-bac2-a78ac7ce96db" />
+<img width="1366" height="768" alt="Screenshot (49)" src="https://github.com/user-attachments/assets/00c7db18-5185-416b-9251-a91c44767838" />
+<img width="1366" height="768" alt="Screenshot (50)" src="https://github.com/user-attachments/assets/a3fbac8c-cee0-4006-899a-e2f452f1d626" />
+<img width="1366" height="768" alt="Screenshot (51)" src="https://github.com/user-attachments/assets/c4827bed-92e7-4e1c-aa45-e62ac52f0f65" />
