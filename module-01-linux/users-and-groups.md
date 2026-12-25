@@ -1,6 +1,23 @@
 # What are users and groups in Linux?
 users are simply the file's owner while groups are user's belonging to the file's group.
 
+### **Some important Linux commands**
+
+| Command    | Purpose                                                             |
+| ---------- | ------------------------------------------------------------------- |
+| `whoami`   | Displays the current logged-in username.                            |
+| `id`       | Displays a user's UID, GID, and group memberships.                  |
+| `useradd`  | Creates a new user account.                                         |
+| `usermod`  | Modifies an existing user account.                                  |
+| `userdel`  | Deletes a user account.                                             |
+| `groupadd` | Creates a new group.                                                |
+| `groupdel` | Deletes a group.                                                    |
+| `groups`   | Displays the groups a user belongs to.                              |
+| `passwd`   | Changes a user's password.                                          |                            |
+| `sudo`     | Executes commands with elevated privileges, subject to permissions. |
+
+
+
 We remember that with chmod, we control what someone that can do with a file.
 with chown, we control who own the file. for example when we create and run
 1. touch permission.txt
@@ -132,5 +149,6 @@ Since that directory didn't exist, it returned the error.
 ### The same exercise in one clean image below:
 
 <img width="1366" height="768" alt="Screenshot (59)" src="https://github.com/user-attachments/assets/9332ba85-5d09-48a5-8107-a9462e582203" />
+
 
 
