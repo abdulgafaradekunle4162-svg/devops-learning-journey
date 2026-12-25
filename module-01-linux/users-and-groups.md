@@ -150,12 +150,12 @@ Since that directory didn't exist, it returned the error.
 
 | Command                            | What i learned                    |
 | ---------------------------------- | --------------------------------- |
-| `sudo useradd `                    | Create a user                     |
-| `id`                          | Check user's UID and GID          |
+| `sudo useradd username`            | Create a user                     |
+| `id username`                      | Check user's UID and GID          |
 | `getent passwd username`           | View user account information     |
 | `sudo mkdir -p /home/username`     | Create a home directory           |
 | `sudo useradd -m username`         | Create both user & home directory |
-| `ls -ld /home/username             | Check home directory exist        |
+| `ls -ld /home/username`            | Check home directory exist        |
 | `sudo chown john:john /home/usern` | Assign ownership                  |
 | `sudo passwd username`             | Set user's password               |
 | `sudo groupadd groupname`          | Create a group                    |
