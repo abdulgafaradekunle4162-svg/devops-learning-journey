@@ -147,7 +147,6 @@ Since that directory didn't exist, it returned the error.
 
 
 ### **Commands used throughout the exercises**
-## **Users & Groups — Practical completed**
 
 | Command                            | What you learned                  |
 | ---------------------------------- | --------------------------------- |
@@ -155,9 +154,10 @@ Since that directory didn't exist, it returned the error.
 | `id john`                          | Check user's UID and GID          |
 | `getent passwd john`               | View user account information     |
 | `sudo mkdir -p /home/john`         | Create a home directory           |
+| `sudo useradd -m john`             | Create both user home directory   |
 | `sudo chown john:john /home/john`  | Assign ownership                  |
 | `sudo passwd john`                 | Set user's password               |
-| `sudo groupadd developers`         | Create a group                    |
+| `sudo groupadd developers`         | Create a developer group          |
 | `sudo usermod -aG developers john` | Add John to a supplementary group |
 | `groups john`                      | Check John's group memberships    |
 
