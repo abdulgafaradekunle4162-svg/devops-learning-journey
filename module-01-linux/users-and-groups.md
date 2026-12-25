@@ -151,7 +151,7 @@ Since that directory didn't exist, it returned the error.
 | Command                            | What i learned                    |
 | ---------------------------------- | --------------------------------- |
 | `sudo useradd `                    | Create a user                     |
-| `id john`                          | Check user's UID and GID          |
+| `id`                          | Check user's UID and GID          |
 | `getent passwd username`           | View user account information     |
 | `sudo mkdir -p /home/username`     | Create a home directory           |
 | `sudo useradd -m username`         | Create both user & home directory |
