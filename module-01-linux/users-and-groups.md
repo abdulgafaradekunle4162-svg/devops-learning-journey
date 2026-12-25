@@ -59,7 +59,7 @@ Basic Syntax: **Sudo useradd username**
 
 **The screenshot below demonstrate how i create and manage a user account called john- A class practical**:
 These are what we carried out: 
-1. if the user name john already exist
+1. Check if the user name john already exist
 2. Add or create the user
 3. ID: User ID (UID) and Group ID (GID)
 4. check the group user belongs to
