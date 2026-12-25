@@ -115,7 +115,6 @@ These are what i achieved:
 <img width="1366" height="768" alt="Screenshot (57)" src="https://github.com/user-attachments/assets/4fd0956d-1a67-4651-9242-3f1f9cb14d82" />
 <img width="1366" height="768" alt="Screenshot (58)" src="https://github.com/user-attachments/assets/1a6b8a81-69b5-4d2c-9ed2-f49525b42511" />
 
-### The mistake i made:
 ### The Mistake I Made and How I Corrected It
 
 While trying to change the ownership of `project-work/app.txt`, I created a directory named `project-work/` and entered it.
@@ -129,4 +128,9 @@ The reason was that I was already inside the `project-work/` directory. By tryin
 Since that directory didn't exist, it returned the error.
 
 **What I learned:** Always be aware of your current working directory when navigating the Linux filesystem. Using `pwd` helps you confirm your current location.
+
+### The same exercise in one clean image below:
+
+<img width="1366" height="768" alt="Screenshot (59)" src="https://github.com/user-attachments/assets/9332ba85-5d09-48a5-8107-a9462e582203" />
+
 
