@@ -106,3 +106,11 @@ These are what i achieved:
 11. Delete developer1 and home directory
 12. Delete backend and frontend groups
 
+**Screenshot below for demonstration**
+
+<img width="1366" height="768" alt="Screenshot (53)" src="https://github.com/user-attachments/assets/99a77f4a-4d02-4094-a8d3-ffe65048a18c" />
+<img width="1366" height="768" alt="Screenshot (54)" src="https://github.com/user-attachments/assets/52d74c52-fe8f-42c7-aa50-ae36fa4fc79e" />
+<img width="1366" height="768" alt="Screenshot (55)" src="https://github.com/user-attachments/assets/19eed3c6-732b-4dc3-92e1-ed48c73893f1" />
+<img width="1366" height="768" alt="Screenshot (56)" src="https://github.com/user-attachments/assets/541a680b-8aae-40da-9edb-4b6b3fd00301" />
+<img width="1366" height="768" alt="Screenshot (57)" src="https://github.com/user-attachments/assets/4fd0956d-1a67-4651-9242-3f1f9cb14d82" />
+<img width="1366" height="768" alt="Screenshot (58)" src="https://github.com/user-attachments/assets/1a6b8a81-69b5-4d2c-9ed2-f49525b42511" />
