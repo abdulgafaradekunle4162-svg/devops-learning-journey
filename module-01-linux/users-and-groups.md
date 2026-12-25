@@ -133,17 +133,11 @@ These are what i achieved:
 <img width="1366" height="768" alt="Screenshot (58)" src="https://github.com/user-attachments/assets/1a6b8a81-69b5-4d2c-9ed2-f49525b42511" />
 
 ### The Mistake I Made and How I Corrected It
-
 While trying to change the ownership of `project-work/app.txt`, I created a directory named `project-work/` and entered it.
-
 I also created a file inside it named `app.txt`. I successfully changed the ownership of the file and was able to list it.
-
 However, when I tried to list the `project-work/` directory again, Linux displayed **"No such file or directory."**
-
 The reason was that I was already inside the `project-work/` directory. By trying to list `project-work/` again, Linux was looking for another directory with the same name inside my current directory.
-
 Since that directory didn't exist, it returned the error.
-
 **What I learned:** Always be aware of your current working directory when navigating the Linux filesystem. Using `pwd` helps you confirm your current location.
 
 ### The same exercise in one clean image below:
@@ -153,20 +147,20 @@ Since that directory didn't exist, it returned the error.
 
 
 ### **Commands used throughout the exercises**
+## **Users & Groups — Practical completed**
 
-| Command    | Purpose                                                             |
-| ---------- | ------------------------------------------------------------------- |
-| `whoami`   | Displays the current logged-in username.                            |
-| `id`       | Displays a user's UID, GID, and group memberships.                  |
-| `who`      | Shows users currently logged into the system.                       |
-| `useradd`  | Creates a new user account.                                         |
-| `usermod`  | Modifies an existing user account.                                  |
-| `userdel`  | Deletes a user account.                                             |
-| `groupadd` | Creates a new group.                                                |
-| `groupdel` | Deletes a group.                                                    |
-| `groups`   | Displays the groups a user belongs to.                              |
-| `passwd`   | Changes a user's password.                                          |
-| `su`       | Switches to another user account.                                   |
-| `sudo`     | Executes commands with elevated privileges, subject to permissions. |
+| Command                            | What you learned                  |
+| ---------------------------------- | --------------------------------- |
+| `sudo useradd john`                | Create a user                     |
+| `id john`                          | Check user's UID and GID          |
+| `getent passwd john`               | View user account information     |
+| `sudo mkdir -p /home/john`         | Create a home directory           |
+| `sudo chown john:john /home/john`  | Assign ownership                  |
+| `sudo passwd john`                 | Set user's password               |
+| `sudo groupadd developers`         | Create a group                    |
+| `sudo usermod -aG developers john` | Add John to a supplementary group |
+| `groups john`                      | Check John's group memberships    |
+
+
 
 
