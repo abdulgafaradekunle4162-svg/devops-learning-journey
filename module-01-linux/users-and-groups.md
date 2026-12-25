@@ -13,9 +13,9 @@ users are simply the file's owner while groups are user's belonging to the file'
 | `groupadd` | Creates a new group.                                                |
 | `groupdel` | Deletes a group.                                                    |
 | `groups`   | Displays the groups a user belongs to.                              |
-| `passwd`   | Changes a user's password.                                          |                            |
+| `passwd`   | Changes a user's password.                                          |                            
 | `sudo`     | Executes commands with elevated privileges, subject to permissions. |
-
+| `Chown`    | Change owner of a user account                                      |
 
 
 We remember that with chmod, we control what someone that can do with a file.
