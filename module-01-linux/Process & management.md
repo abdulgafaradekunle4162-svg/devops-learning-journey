@@ -17,7 +17,6 @@ for example:
 6. Monitoring processes with "job", "fg", and "bg".
 7. Stopping processes with "KILL"
 8. Practical Assignment
-The sequence will be followed without rushing.
 
 ### Lesson 1.1: Process ID (PID
 Every running process has a unique identification number called PID, Linux uses this number to identify and manage individual processes.
