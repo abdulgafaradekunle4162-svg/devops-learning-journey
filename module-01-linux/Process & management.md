@@ -18,6 +18,14 @@ for example:
 7. Stopping processes with "KILL"
 8. Practical Assignment
 
-### Lesson 1.1: Process ID (PID
+### Lesson 1.1: Process ID (PID)
 Every running process has a unique identification number called PID, Linux uses this number to identify and manage individual processes.
-   
+for example, when we execute a command such as **sleep 300** Linux start a process that waits for 300 seconds.
+
+### What is sleep 300?
+Terminal will appear to stop for responding because the command is running in the foreground. to stop it before 300 seconds expire, we press
+CTRL+C and it start responding again. And that simply teach us: foreground and Background process.
+
+###What is foreground and background process
+1. Foreground process: A process running in the foreground occupies the terminal until it is finished or interrupted
+2. Background process: A process running in the background allows you to use terminal while it runs.
