@@ -48,3 +48,11 @@ for example: [1] 1313 in my labex practical screenshot below.
 **Screenshot image below for my practical demonstration:**
 <img width="1366" height="768" alt="Screenshot (61)" src="https://github.com/user-attachments/assets/7c143454-9070-426c-80a1-e8d4aa9748c4" />
 <img width="1366" height="768" alt="Screenshot (62)" src="https://github.com/user-attachments/assets/74110fd6-3874-4cc9-907c-160383e41565" />
+
+The firsts screenshot image show  how i run **sleep 300** and i interrupted it with CTRL+C and it stopped.
+The second screenshot image show how i run **sleep 300**, but couldn't get to open second terminal to identify the PID
+The third **sleep 300 &** is where is started the process in the background and still continue to identify the process ID (PID) the number is:
+[1] 1313 that use to explained JOB number and PID above. 
+The rest i just verify the PID number using **PS -P**, Stop the process using **KILL** and verify if it as stopped. Next is PPID.
+
+### What is PPID?
